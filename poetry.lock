@@ -365,8 +365,8 @@ requests = "^2.28.2"
 [package.source]
 type = "git"
 url = "https://github.com/whitkirkchurch/churchsuite-utilities.git"
-reference = "5f81512e67ccc34f59847548b45aa01cf2466fa5"
-resolved_reference = "5f81512e67ccc34f59847548b45aa01cf2466fa5"
+reference = "8ad510d18e48a0cfdf68ef8c0c3415611be1a921"
+resolved_reference = "8ad510d18e48a0cfdf68ef8c0c3415611be1a921"
 
 [[package]]
 name = "click"
@@ -1368,4 +1368,4 @@ socks = ["PySocks (>=1.5.6,!=1.5.7,<2.0)"]
 [metadata]
 lock-version = "2.1"
 python-versions = "==3.13.7"
-content-hash = "05ec6744c65fe983131e3599ab9a766811aa057bb64b9797d4134e9d11b654e9"
+content-hash = "ab6135dd7ad884e0467d56d9cc42816602afbd20503f92c38ed394b030cd4bf7"
